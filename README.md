@@ -42,11 +42,11 @@
 
 ### Тестирование
 
-<img width="440" height="113" alt="image" src="https://github.com/user-attachments/assets/d97f33bc-2e57-48ca-8d07-ba2ac9b3cd24" />
+1. <img width="440" height="113" alt="image" src="https://github.com/user-attachments/assets/d97f33bc-2e57-48ca-8d07-ba2ac9b3cd24" />
 
-<img width="402" height="347" alt="image" src="https://github.com/user-attachments/assets/02e2c575-28af-4a8c-86ff-2c1714fc42eb" />
+2. <img width="402" height="347" alt="image" src="https://github.com/user-attachments/assets/02e2c575-28af-4a8c-86ff-2c1714fc42eb" />
 
-<img width="440" height="548" alt="image" src="https://github.com/user-attachments/assets/036482bf-bb98-464b-b4c4-4e114bb88e5c" />
+3. <img width="440" height="548" alt="image" src="https://github.com/user-attachments/assets/036482bf-bb98-464b-b4c4-4e114bb88e5c" />
 
 # Задание 3
 
