@@ -73,15 +73,15 @@ T sum(const std::vector<T>& items);
 
 1. <img width="293" height="164" alt="image" src="https://github.com/user-attachments/assets/9634c996-434f-4661-acae-03d5858f4204" />
 
-<img width="331" height="143" alt="image" src="https://github.com/user-attachments/assets/f51ac101-8e3a-4880-8072-868dcb30f41b" />
+   <img width="331" height="143" alt="image" src="https://github.com/user-attachments/assets/f51ac101-8e3a-4880-8072-868dcb30f41b" />
 
 2. <img width="290" height="84" alt="image" src="https://github.com/user-attachments/assets/c406b1b8-38f3-4243-9ce0-f4244d0108ff" />
 
-<img width="291" height="87" alt="image" src="https://github.com/user-attachments/assets/7487a49b-8f5f-42a1-8e3d-642cda3434ed" />
+   <img width="291" height="87" alt="image" src="https://github.com/user-attachments/assets/7487a49b-8f5f-42a1-8e3d-642cda3434ed" />
 
 3. <img width="288" height="86" alt="image" src="https://github.com/user-attachments/assets/211b2983-5ee1-4924-864e-ebf35e902f95" />
 
-<img width="293" height="86" alt="image" src="https://github.com/user-attachments/assets/b68cac32-fe44-4e11-8e78-2cdc171285f8" />
+   <img width="293" height="86" alt="image" src="https://github.com/user-attachments/assets/b68cac32-fe44-4e11-8e78-2cdc171285f8" />
 
 # Задание 4
 
