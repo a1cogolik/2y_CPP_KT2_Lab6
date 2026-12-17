@@ -71,15 +71,15 @@ T sum(const std::vector<T>& items);
 
 ### Тестирование
 
-<img width="293" height="164" alt="image" src="https://github.com/user-attachments/assets/9634c996-434f-4661-acae-03d5858f4204" />
+1. <img width="293" height="164" alt="image" src="https://github.com/user-attachments/assets/9634c996-434f-4661-acae-03d5858f4204" />
 
 <img width="331" height="143" alt="image" src="https://github.com/user-attachments/assets/f51ac101-8e3a-4880-8072-868dcb30f41b" />
 
-<img width="290" height="84" alt="image" src="https://github.com/user-attachments/assets/c406b1b8-38f3-4243-9ce0-f4244d0108ff" />
+2. <img width="290" height="84" alt="image" src="https://github.com/user-attachments/assets/c406b1b8-38f3-4243-9ce0-f4244d0108ff" />
 
 <img width="291" height="87" alt="image" src="https://github.com/user-attachments/assets/7487a49b-8f5f-42a1-8e3d-642cda3434ed" />
 
-<img width="288" height="86" alt="image" src="https://github.com/user-attachments/assets/211b2983-5ee1-4924-864e-ebf35e902f95" />
+3. <img width="288" height="86" alt="image" src="https://github.com/user-attachments/assets/211b2983-5ee1-4924-864e-ebf35e902f95" />
 
 <img width="293" height="86" alt="image" src="https://github.com/user-attachments/assets/b68cac32-fe44-4e11-8e78-2cdc171285f8" />
 
@@ -101,11 +101,11 @@ T sum(const std::vector<T>& items);
 
 ### Тестирование
 
-<img width="318" height="125" alt="image" src="https://github.com/user-attachments/assets/c50451c7-7f47-4f6a-a3a7-b9fb5ac8bed8" />
+1. <img width="318" height="125" alt="image" src="https://github.com/user-attachments/assets/c50451c7-7f47-4f6a-a3a7-b9fb5ac8bed8" />
 
-<img width="312" height="227" alt="image" src="https://github.com/user-attachments/assets/6470ce0a-e15d-4376-ae32-56ac093f46e9" />
+2. <img width="312" height="227" alt="image" src="https://github.com/user-attachments/assets/6470ce0a-e15d-4376-ae32-56ac093f46e9" />
 
-<img width="287" height="58" alt="image" src="https://github.com/user-attachments/assets/9a48d9b8-ad06-402d-b2b2-76e7f135207f" />
+3. <img width="287" height="58" alt="image" src="https://github.com/user-attachments/assets/9a48d9b8-ad06-402d-b2b2-76e7f135207f" />
 
 <img width="257" height="267" alt="image" src="https://github.com/user-attachments/assets/65caf6da-1d99-4470-a66a-ef3794545d2b" />
 
